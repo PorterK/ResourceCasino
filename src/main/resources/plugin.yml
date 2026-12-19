@@ -1,7 +1,7 @@
 name: ResourceCasino
 version: '${version}'
 main: net.kalob.ResourceCasino.ResourceCasinoPlugin
-api-version: '26.3'
+api-version: '26.4.1'
 description: Bet iron, copper, emeralds, diamonds and netherite on roulette, slots, horse racing, Plinko and the wheel.
 author: PorterK
 website: https://github.com/PorterK/ResourceCasino

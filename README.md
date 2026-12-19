@@ -1,12 +1,12 @@
 # ResourceCasino
 
-A Paper plugin for **Minecraft 26.3**: a casino that runs on real resources. Deposit **copper, iron, emeralds, diamonds or netherite**, play **Roulette, Slots, Horse Racing, Plinko or Spin the Wheel**, and withdraw whatever you have left. Like a real casino, every game gives the house a small edge, so over time the house wins.
+A Paper plugin for **Minecraft 26.4.1**: a casino that runs on real resources. Deposit **copper, iron, emeralds, diamonds or netherite**, play **Roulette, Slots, Horse Racing, Plinko or Spin the Wheel**, and withdraw whatever you have left. Like a real casino, every game gives the house a small edge, so over time the house wins.
 
 ## Download
 
 **[⬇ ResourceCasino.jar (latest build)](https://github.com/PorterK/ResourceCasino/releases/download/latest/ResourceCasino.jar)**
 
-Drop it into your server's `plugins/` folder and restart. You need Paper 26.3 running on Java 25. Then, as an op, run `/casino build` once to build the casino floor.
+Drop it into your server's `plugins/` folder and restart. You need Paper 26.4.1 running on Java 25. Then, as an op, run `/casino build` once to build the casino floor.
 
 ## How it works
 
@@ -84,4 +84,4 @@ Balances are saved in `plugins/ResourceCasino/data.yml` every minute and on shut
 ./gradlew build    # needs JDK 25 → build/libs/ResourceCasino-<version>.jar
 ```
 
-GitHub Actions builds every push and tests it on a live Paper 26.3 server. The test builds the casino floor, checks every station, runs 300,000 rounds of each game to confirm the house edge, spins the big wheel and the roulette wheel, runs a horse race and drops Plinko balls. Pushes to `main` update the **latest** release. Pushing a tag like `v1.0.1` creates a versioned release.
+GitHub Actions builds every push and tests it on a live Paper 26.4.1 server. The test builds the casino floor, checks every station, runs 300,000 rounds of each game to confirm the house edge, spins the big wheel and the roulette wheel, runs a horse race and drops Plinko balls. Pushes to `main` update the **latest** release. Pushing a tag like `v1.0.1` creates a versioned release.
